@@ -1,0 +1,9 @@
+1:"$Sreact.fragment"
+2:I[9133,["/petlife/_next/static/chunks/0m.12fnj.e0ef.js"],"ClientPageRoot"]
+3:I[6030,["/petlife/_next/static/chunks/0m.12fnj.e0ef.js","/petlife/_next/static/chunks/01cb3ssx3ncmm.js","/petlife/_next/static/chunks/0y9vi3vy4.2mg.js","/petlife/_next/static/chunks/05-pn9h2dm.1c.js"],"default"]
+6:I[8056,["/petlife/_next/static/chunks/0m.12fnj.e0ef.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/petlife/_next/static/chunks/05-pn9h2dm.1c.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"x6duHyaqkNUfHgSUXVJZb"}
+4:{}
+5:"$0:rsc:props:children:0:props:serverProvidedParams:params"
+8:null
