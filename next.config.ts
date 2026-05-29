@@ -1,19 +1,27 @@
 import type { NextConfig } from "next";
 
+const isProduction = process.env.NODE_ENV === "production";
+
 const nextConfig: NextConfig = {
-  // 生产优化：压缩输出
-  compress: true,
+  // GitHub Pages 静态导出
+  output: "export",
 
-  // 关闭 source map 减小体积
-  productionBrowserSourceMaps: false,
+  // 如果仓库名不是 username.github.io，需要改成你的仓库名
+  // 例如: basePath: "/petlife",
+  basePath: "/petlife",
 
-  // 图片优化（国内用腾讯云COS作为图片源）
+  // 图片优化（静态导出时关闭）
   images: {
-    formats: ["image/webp", "image/avif"],
-    minimumCacheTTL: 86400, // 缓存1天
+    unoptimized: true,
   },
 
-  // 减小 JS 包体积
+  // 压缩
+  compress: true,
+
+  // 关闭 source map
+  productionBrowserSourceMaps: false,
+
+  // 减小包体积
   experimental: {
     optimizePackageImports: [
       "framer-motion",
@@ -23,10 +31,7 @@ const nextConfig: NextConfig = {
     ],
   },
 
-  // 国内服务器出口带宽有限，开启 gzip
   poweredByHeader: false,
 };
 
 export default nextConfig;
-
-import('@opennextjs/cloudflare').then(m => m.initOpenNextCloudflareForDev());

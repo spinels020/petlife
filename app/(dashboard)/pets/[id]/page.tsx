@@ -1,3 +1,11 @@
+import { MOCK_PETS } from "@/lib/constants";
+
+export function generateStaticParams() {
+  return MOCK_PETS.map((pet) => ({
+    id: pet.id,
+  }));
+}
+
 export default function PetProfilePage() {
   return (
     <div className="flex items-center justify-center min-h-[60vh]">
